@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grafika okolicznościowa</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #1a1a2e;
+    }
+    svg {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <<?xml version="1.0" encoding="UTF-8"?>
+<svg id="poster" xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+        <title id="title">Międzynarodowy Dzień Pomocy Ofiarom Tortur</title>
+        <desc id="desc">Okolicznościowa grafika z dopiskiem dla Cesarzowej Małgorzaty i pozdrowieniami od Cesarza.</desc>
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#14213d"/>
+            <stop offset="0.45" stop-color="#32235f"/>
+            <stop offset="1" stop-color="#7a4f20"/>
+          </linearGradient>
+          <radialGradient id="light" cx="50%" cy="33%" r="55%">
+            <stop offset="0" stop-color="#fff2bd" stop-opacity="0.50"/>
+            <stop offset="0.35" stop-color="#f5cf72" stop-opacity="0.18"/>
+            <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+          </radialGradient>
+          <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.30"/>
+          </filter>
+          <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+            <feGaussianBlur stdDeviation="10" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <style>
+            .smallcaps { font-family: Georgia, 'Times New Roman', serif; letter-spacing: 4px; }
+            .serif { font-family: Georgia, 'Times New Roman', serif; }
+            .sans { font-family: 'Segoe UI', Arial, sans-serif; }
+            .title { font-size: 66px; font-weight: 700; fill: #fff7dc; }
+            .subtitle { font-size: 38px; fill: #f7e8b5; }
+            .body { font-size: 48px; font-weight: 600; fill: #ffffff; }
+            .body2 { font-size: 54px; font-weight: 700; fill: #ffffff; }
+            .footer { font-size: 42px; font-weight: 600; fill: #fff1c7; }
+          </style>
+        </defs>
+
+        <rect width="1200" height="1600" fill="url(#bg)"/>
+        <rect width="1200" height="1600" fill="url(#light)"/>
+
+        <g fill="#fff4c9" opacity="0.45">
+          <circle cx="110" cy="135" r="3"/><circle cx="1035" cy="170" r="2.5"/><circle cx="104" cy="990" r="2"/>
+          <circle cx="1052" cy="1045" r="3"/><circle cx="228" cy="327" r="2"/><circle cx="963" cy="407" r="2"/>
+          <circle cx="245" cy="1390" r="2.6"/><circle cx="975" cy="1320" r="2"/><circle cx="575" cy="112" r="2.2"/>
+        </g>
+
+        <rect x="92" y="102" width="1016" height="1396" rx="56" fill="#10182f" opacity="0.50" filter="url(#shadow)"/>
+        <rect x="118" y="128" width="964" height="1344" rx="44" fill="none" stroke="#f5d37b" stroke-width="3" opacity="0.70"/>
+        <rect x="144" y="154" width="912" height="1292" rx="32" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.25"/>
+
+        <g transform="translate(600 355)" filter="url(#softGlow)" opacity="0.96">
+          <path d="M-155 25 C-92 -42 -18 -48 42 7 C83 45 114 50 164 35 C130 76 82 94 33 78 C3 69 -23 46 -46 24 C-79 -9 -117 -4 -155 25Z" fill="#fff8df" opacity="0.96"/>
+          <path d="M-26 5 C16 -78 93 -107 181 -90 C110 -55 67 -8 53 67 C29 47 5 27 -26 5Z" fill="#f7e6b0" opacity="0.82"/>
+          <path d="M-56 12 C-104 -45 -170 -70 -246 -54 C-168 -20 -113 23 -82 84 C-76 55 -68 30 -56 12Z" fill="#ffffff" opacity="0.70"/>
+          <circle cx="72" cy="-1" r="6" fill="#3a2a36" opacity="0.70"/>
+        </g>
+
+        <g transform="translate(600 1180) scale(0.76)" opacity="0.9">
+          <ellipse cx="0" cy="180" rx="185" ry="30" fill="#000" opacity="0.18"/>
+          <rect x="-52" y="-18" width="104" height="188" rx="18" fill="#fff4d7"/>
+          <rect x="-42" y="4" width="84" height="148" rx="12" fill="#f4dba2" opacity="0.48"/>
+          <path d="M0 -94 C35 -50 32 -20 0 0 C-31 -20 -35 -51 0 -94Z" fill="#ffd46a"/>
+          <path d="M0 -68 C18 -38 16 -19 0 -8 C-17 -19 -18 -40 0 -68Z" fill="#fff8d0"/>
+        </g>
+
+        <text x="600" y="248" text-anchor="middle" class="smallcaps subtitle">26 CZERWCA</text>
+        <text x="600" y="488" text-anchor="middle" class="serif title">
+          <tspan x="600" dy="0">Międzynarodowy Dzień</tspan>
+          <tspan x="600" dy="78">Pomocy Ofiarom Tortur</tspan>
+        </text>
+
+        <line x1="270" y1="652" x2="930" y2="652" stroke="#f5d37b" stroke-width="3" opacity="0.75"/>
+        <circle cx="600" cy="652" r="9" fill="#f5d37b" opacity="0.90"/>
+
+        <text x="600" y="782" text-anchor="middle" class="sans body">
+          <tspan x="600" dy="0">Niech Cesarzowa Małgorzata</tspan>
+          <tspan x="600" dy="66">nie zamartwia się.</tspan>
+        </text>
+
+        <text x="600" y="948" text-anchor="middle" class="sans body2">
+          <tspan>Jest </tspan><tspan fill="#fff6c8">w miarę</tspan><tspan> dobrze.</tspan>
+        </text>
+        <line x1="498" y1="967" x2="703" y2="967" stroke="#ffe082" stroke-width="8" stroke-linecap="round"/>
+
+        <text x="600" y="1080" text-anchor="middle" class="serif subtitle" opacity="0.94">
+          <tspan>z troską, nadzieją i spokojem</tspan>
+        </text>
+
+        <text x="600" y="1412" text-anchor="middle" class="serif footer">Pozdrowienia od Cesarza</text>
+      </svg>>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+    <!-- zawartość SVG -->
+  </svg>
+
+</body>
+</html>
